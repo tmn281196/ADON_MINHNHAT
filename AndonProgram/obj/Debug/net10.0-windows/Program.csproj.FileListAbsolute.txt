@@ -1,0 +1,46 @@
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\bin\Debug\net10.0-windows\Program.exe
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\bin\Debug\net10.0-windows\Program.deps.json
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\bin\Debug\net10.0-windows\Program.runtimeconfig.json
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\bin\Debug\net10.0-windows\Program.dll
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\bin\Debug\net10.0-windows\Program.pdb
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\bin\Debug\net10.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\Program.csproj.AssemblyReference.cache
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\Program_MarkupCompile.cache
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\Program_MarkupCompile.lref
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\Program.g.resources
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\Program.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\Program.AssemblyInfoInputs.cache
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\Program.AssemblyInfo.cs
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\Program.csproj.CoreCompileInputs.cache
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\Program.csproj.Up2Date
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\Program.dll
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\refint\Program.dll
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\Program.pdb
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\Program.genruntimeconfig.cache
+C:\Users\tmnvi\Downloads\ANDON MANUAL\DemoC#\ANDON_MOONSUNG_SYSTEM\Program\obj\Debug\net10.0-windows\ref\Program.dll
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\bin\Debug\net10.0-windows\Program.exe
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\bin\Debug\net10.0-windows\Program.deps.json
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\bin\Debug\net10.0-windows\Program.runtimeconfig.json
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\bin\Debug\net10.0-windows\Program.dll
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\bin\Debug\net10.0-windows\Program.pdb
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\bin\Debug\net10.0-windows\CommunityToolkit.Mvvm.dll
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\Program.csproj.AssemblyReference.cache
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\MainWindow.g.cs
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\App.g.cs
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\Program_MarkupCompile.cache
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\Program_MarkupCompile.lref
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\MainWindow.baml
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\Program.g.resources
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\Program.GeneratedMSBuildEditorConfig.editorconfig
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\Program.AssemblyInfoInputs.cache
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\Program.AssemblyInfo.cs
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\Program.csproj.CoreCompileInputs.cache
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\Program.csproj.Up2Date
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\Program.dll
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\refint\Program.dll
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\Program.pdb
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\Program.genruntimeconfig.cache
+D:\1ABC\TNG\#LATEST\Networking\ADON\AndonProgram\obj\Debug\net10.0-windows\ref\Program.dll

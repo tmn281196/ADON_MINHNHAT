@@ -1,0 +1,135 @@
+﻿<Window x:Class="Program.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Program"
+        mc:Ignorable="d"
+        Title="MainWindow"  Width="800" Closing="WindowClosing">
+    <Grid>
+        <StackPanel      >
+            <!--<TextBlock Text="{Binding HostIP}"/>
+            <TextBlock Text="{Binding HostPort}"/>-->
+            <StackPanel Margin="5">
+                <TextBlock Text="Factory 1 - MANUAL" Foreground="BLUE" FontSize="25"/>
+                <TextBlock Text="{Binding DateTimeNow}" Foreground="BLUE" FontSize="20"/>
+
+            </StackPanel>
+
+            <TabControl SelectedIndex="{Binding SelectedTabIndex}">
+                <TabItem Header="Realtime">
+                    <StackPanel>
+             
+                        <TextBlock Text="{Binding IssueText}" FontWeight="Bold" VerticalAlignment="Center" FontSize="30" Margin="5 5" Foreground="Red" HorizontalAlignment="Right"/>
+
+                        <ItemsControl  ItemsSource="{Binding Factory.ProductionProcesses[0].ProductionLines}" >
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <StackPanel Orientation="Vertical" />
+                                </ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <StackPanel Orientation="Horizontal" Margin="5">
+                                        <TextBlock Text="{Binding Name}" FontWeight="Bold" VerticalAlignment="Center" FontSize="15" Margin="5 5"/>
+                                        <ItemsControl  ItemsSource="{Binding Machines}" >
+                                            <ItemsControl.ItemsPanel>
+                                                <ItemsPanelTemplate>
+                                                    <StackPanel Orientation="Horizontal"/>
+                                                </ItemsPanelTemplate>
+                                            </ItemsControl.ItemsPanel>
+
+                                            <ItemsControl.ItemTemplate>
+                                                <DataTemplate>
+                                                    <StackPanel Orientation="Horizontal" Margin="2">
+                                                        <Label Content="{Binding Name}" FontWeight="Bold" Width="50" Height="50" >
+                                                            <Label.Style>
+                                                                <Style TargetType="Label">
+                                                                    <Setter Property="Background" Value="LightBlue"/>
+                                                                    <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                                                                    <Setter Property="VerticalContentAlignment" Value="Center"/>
+                                                                    <Style.Triggers>
+                                                                        <DataTrigger Binding="{Binding HasIssue}" Value="True">
+                                                                            <Setter Property="Background" Value="Red"/>
+                                                                        </DataTrigger>
+                                                                    </Style.Triggers>
+                                                                </Style>
+                                                            </Label.Style>
+                                                        </Label>
+                                                        <!--<TextBlock Text="{Binding MaterialIssue.IssueElapsed}" FontWeight="Bold" />-->
+                                                    </StackPanel>
+                                                </DataTemplate>
+                                            </ItemsControl.ItemTemplate>
+                                        </ItemsControl>
+                                        <TextBlock Text="DOWN TIME" FontWeight="Bold" VerticalAlignment="Center" FontSize="15" Margin="5 5"/>
+                                        <TextBlock Text="{Binding IssueElapsed, StringFormat=hh\\:mm\\:ss}" FontWeight="Bold" VerticalAlignment="Center" FontSize="30" Margin="5 5" Foreground="Red"/>
+
+
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                    
+                </TabItem>
+                <TabItem Header="Statistics">
+
+                    <StackPanel>
+
+
+                        <DataGrid ItemsSource="{Binding Factory.ProductionProcesses[0].ProductionLines}"
+                              AutoGenerateColumns="False"
+                              CanUserAddRows="False"
+                              IsReadOnly="True"
+                              CanUserSortColumns="False"
+                              CanUserResizeColumns="False"
+                              CanUserResizeRows="False">
+
+                            <DataGrid.Columns>
+
+                                <!-- Cột Text thông thường -->
+                                <DataGridTextColumn Header="Line"
+                                Binding="{Binding Name}"
+                                Width="100"
+                                FontSize="15"/>
+
+                                <DataGridTextColumn Header="Quality"
+                                Binding="{Binding QualityStopTime}"
+                                Width="100"
+                                FontSize="15"/>
+                                <DataGridTextColumn Header="M/C"
+                                 Binding="{Binding McStopTime}"
+                                 Width="100"
+                                 FontSize="15"/>
+                                <DataGridTextColumn Header="Material"
+                                Binding="{Binding MaterialStopTime}"
+                                Width="100"
+                                FontSize="15"/>
+                                <DataGridTextColumn Header="L/B"
+                                 Binding="{Binding LbStopTime}"
+                                 Width="100"
+                                 FontSize="15"/>
+                                <DataGridTextColumn Header="Total Down Time"
+                                   Binding="{Binding TotalStopTime}"
+                                   Width="100"
+                                   FontSize="15"/>
+                                <DataGridTextColumn Header="Expected Up Time"
+                            Binding="{Binding ExpectWorkingTime}"
+                            Width="110"
+                            FontSize="15"/>
+                                <DataGridTextColumn Header="% Down Time"
+                            Binding="{Binding PercentStopTime}"
+                            Width="110"
+                            FontSize="15"/>
+                            </DataGrid.Columns>
+
+                        </DataGrid>
+                    </StackPanel>
+                 
+                </TabItem>
+
+            </TabControl>
+           
+        </StackPanel>
+    </Grid>
+</Window>
